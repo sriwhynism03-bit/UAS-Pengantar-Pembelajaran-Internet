@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mata Kuliah | Lab Fisika Elektronika & Instrumentasi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0f24;
+      color: #fff;
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, #0056b3, #00c6ff);
+    }
+
+    .hero-section {
+      position: relative;
+      background-image: url('images/matkul-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 40, 0.6);
+    }
+
+    .hero-section .content {
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .semester-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      border-radius: 20px;
+      padding: 20px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .semester-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.5);
+      background: rgba(0, 255, 255, 0.1);
+    }
+
+    .semester-title {
+      font-weight: 600;
+      color: #00eaff;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .list-group {
+      margin-bottom: 0;
+      flex-grow: 1;
+    }
+
+    .list-group-item {
+      background: transparent;
+      border: none;
+      color: #fff;
+      padding: 4px 0;
+      text-align: left;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #0056b3, #00c6ff);
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-section {
+        height: 40vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Lab Elektronika & Instrumentasi</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="biodata.html">Biodata</a></li>
+          <li class="nav-item"><a class="nav-link" href="informasi.html">Informasi Lab</a></li>
+          <li class="nav-item"><a class="nav-link active" href="matakuliah.html">Mata Kuliah</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kotak Saran</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="content">
+      <h1 class="fw-bold">Mata Kuliah</h1>
+      <p class="lead">Rangkaian pembelajaran bidang Elektronika dan Instrumentasi</p>
+    </div>
+  </header>
+
+  <!-- Daftar Mata Kuliah -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold text-info mb-5">Daftar Mata Kuliah per Semester</h2>
+
+      <!-- Row Semester 1–3 -->
+      <div class="row g-4 align-items-stretch">
+        <!-- Semester 1 -->
+        <div class="col-md-6 col-lg-4 d-flex">
+          <div class="semester-card w-100">
+            <h4 class="semester-title">Semester 1</h4>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Fisika Dasar I</li>
+              <li class="list-group-item">Kimia Dasar</li>
+              <li class="list-group-item">Biologi Dasar</li>
+              <li class="list-group-item">Matematika Dasar</li>
+              <li class="list-group-item">Pendidikan Pancasila</li>
+              <li class="list-group-item">Pendidikan Kewarganegaraan</li>
+              <li class="list-group-item">Bahasa Indonesia</li>
+              <li class="list-group-item">Pendidikan Agama</li>
+            </ul>
+            <a href="https://www.instagram.com/ipmisidrapbkptunhas/" class="stretched-link"></a>
+          </div>
+        </div>
+
+        <!-- Semester 2 -->
+        <div class="col-md-6 col-lg-4 d-flex">
+          <div class="semester-card w-100">
+            <h4 class="semester-title">Semester 2</h4>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Fisika Dasar II</li>
+              <li class="list-group-item">Mekanika Dasar</li>
+              <li class="list-group-item">Termodinamika</li>
+              <li class="list-group-item">Fisika Gelombang</li>
+              <li class="list-group-item">Fisika Matematika 1</li>
+              <li class="list-group-item">Wawasan Budaya dan Ipteks BMI</li>
+              <li class="list-group-item">Bahasa Inggris</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Semester 3 -->
+        <div class="col-md-6 col-lg-4 d-flex">
+          <div class="semester-card w-100">
+            <h4 class="semester-title">Semester 3</h4>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Elektronika Fisis 1</li>
+              <li class="list-group-item">Pratikum Elektronika Fisis 1</li>
+              <li class="list-group-item">Fisika Komputasi</li>
+              <li class="list-group-item">Praktikum Fisika Komputasi</li>
+              <li class="list-group-item">Fisika Kuantum</li>
+              <li class="list-group-item">Fisika Matematika 2</li>
+              <li class="list-group-item">Mekanika Lanjutan</li>
+              <li class="list-group-item">Teori Medan Elektromagnet 1</li>
+              <li class="list-group-item">Fisika Atom dan Molekul</li>
+              <li class="list-group-item">Statistika Pengukuran</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row Semester 4–5 (di tengah) -->
+      <div class="row g-4 align-items-stretch justify-content-center mt-2">
+        <!-- Semester 4 -->
+        <div class="col-md-6 col-lg-4 d-flex">
+          <div class="semester-card w-100">
+            <h4 class="semester-title">Semester 4</h4>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Elektronnika Fisis 2</li>
+              <li class="list-group-item">Praktikum Elektronika Fisis 2</li>
+              <li class="list-group-item">Teori Medan Elektromagnet 2</li>
+              <li class="list-group-item">Metode Penulisan Ilmiah</li>
+              <li class="list-group-item">Sistem Instrumentasi</li>
+              <li class="list-group-item">Fisika Zat Padat</li>
+              <li class="list-group-item">Kewirausahaan</li>
+              <li class="list-group-item">Kapsel Elektronika dan Instrumentasi</li>
+              <li class="list-group-item">Fisika Nuklir</li>
+              <li class="list-group-item">Fisika Statistik</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Semester 5 -->
+        <div class="col-md-6 col-lg-4 d-flex">
+          <div class="semester-card w-100">
+            <h4 class="semester-title">Semester 5</h4>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Instrumentasi Medik</li>
+              <li class="list-group-item">Mikrokontroler</li>
+              <li class="list-group-item">Praktikum Mikrokontroler</li>
+              <li class="list-group-item">Mikroprosessor</li>
+              <li class="list-group-item">Praktikum Mikroprosessor</li>
+              <li class="list-group-item">Sistem Sensor</li>
+              <li class="list-group-item">Praktikum Sistem Sensor</li>
+              <li class="list-group-item">Mata Kuliah Lab Peminatan Lain (Opsional)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Laboratorium Fisika Elektronika & Instrumentasi | Universitas Hasanuddin</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

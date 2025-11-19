@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda | Lab Fisika Elektronika & Instrumentasi</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0f24;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Navbar sama dengan matakuliah */
+    .navbar {
+      background: linear-gradient(90deg, #0056b3, #00c6ff);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      background: url('images/lab-electronics-bg.jpg') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 40, 0.7);
+    }
+
+    .hero-section .content {
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .hero-section p {
+      font-size: 1.1rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    .btn-custom {
+      background-color: #00eaff;
+      color: #0a0f24;
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 10px 25px;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #ffffff;
+      color: #0056b3;
+      transform: translateY(-2px);
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Tentang Lab – card transparan ala neon */
+    .about-lab {
+      padding: 70px 0;
+    }
+
+    .about-box {
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 20px;
+      border: 1px solid rgba(0, 255, 255, 0.25);
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.15);
+      padding: 25px;
+    }
+
+    .about-lab h2 {
+      color: #00eaff;
+    }
+
+    .about-lab p {
+      color: #d3d8ff;
+      text-align: justify;
+    }
+
+    .about-lab img {
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+    }
+
+    /* Highlight Section */
+    .highlight {
+      padding: 70px 0;
+    }
+
+    .highlight-title {
+      color: #00eaff;
+    }
+
+    .highlight .card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.15);
+      transition: all 0.3s ease;
+    }
+
+    .highlight .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.5);
+      background: rgba(0, 255, 255, 0.08);
+    }
+
+    .highlight .bi {
+      font-size: 2.5rem;
+      color: #00eaff;
+      margin-bottom: 12px;
+    }
+
+    .highlight h5 {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .highlight p {
+      color: #d3d8ff;
+      font-size: 0.95rem;
+    }
+
+    /* Tim Pengajar */
+    .team-section {
+      padding: 70px 0;
+    }
+
+    .team-title {
+      color: #00eaff;
+    }
+
+    .team-card {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 18px;
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      box-shadow: 0 0 12px rgba(0, 255, 255, 0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+      position: relative;
+    }
+
+    .team-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+    }
+
+    .team-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .team-card .info {
+      padding: 15px 18px 18px;
+    }
+
+    .team-card h6 {
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .team-card p {
+      font-size: 0.86rem;
+      color: #c5cbff;
+      margin-bottom: 0;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #0056b3, #00c6ff);
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      .hero-section {
+        height: 55vh;
+      }
+      .hero-section h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Lab Elektronika & Instrumentasi</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="biodata.html">Biodata</a></li>
+          <li class="nav-item"><a class="nav-link" href="informasi.html">Informasi Lab</a></li>
+          <li class="nav-item"><a class="nav-link" href="matakuliah.html">Mata Kuliah</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kotak Saran</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="content">
+      <h1>Laboratorium Fisika Elektronika & Instrumentasi</h1>
+      <p>Tempat berinovasi dalam bidang sensor, kapasitor biomassa, sistem kendali, dan laser.</p>
+      <a href="https://phys.sci.unhas.ac.id/" class="btn btn-custom mt-3">Pelajari Lebih Lanjut</a>
+    </div>
+  </header>
+
+  <!-- Tentang Lab -->
+  <section class="about-lab">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <div class="about-box">
+            <h2 class="fw-bold mb-3">Tentang Laboratorium</h2>
+            <p>
+              Laboratorium Elektronika & Instrumentasi merupakan tempat mahasiswa mempelajari penerapan fisika dalam dunia teknologi. 
+              Di sini mahasiswa melakukan eksperimen dengan sensor, mikrokontroler, sistem kendali, serta kalibrasi alat ukur modern. 
+              Dengan fasilitas lengkap dan bimbingan dosen ahli, lab ini menjadi pusat pengembangan ide, inovasi, dan riset berbasis sains.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="elins.jpg" class="img-fluid" alt="Laboratorium Elektronika dan Instrumentasi">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlight Konsentrasi Penelitian -->
+  <section class="highlight text-center">
+    <div class="container">
+      <h3 class="fw-bold highlight-title mb-5">Konsentrasi Penelitian</h3>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <i class="bi bi-cpu"></i>
+            <h5>Internet of Things (IoT)</h5>
+            <p>Eksperimen sensor gerak, PIR, suhu, cahaya, serta pemrograman mikrokontroler seperti Arduino & ESP32 untuk sistem pemantauan dan kontrol jarak jauh.</p>
+            <a href="https://link.springer.com/article/10.1007/s11227-025-07230-w" class="stretched-link"></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <i class="bi bi-gear-wide-connected"></i>
+            <h5>Kapasitor dari Biomassa</h5>
+            <p>Kapasitor dengan elektroda berbahan limbah hayati terbarukan yang lebih ramah lingkungan, sebagai alternatif material penyimpan energi.</p>
+            <a href="https://pdf.sciencedirectassets.com/271367/1-s2.0-S0378775325X00045/1-s2.0-S037877532500240X/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAsaCXVzLWVhc3QtMSJGMEQCIAdgHm89dBVQwOOlvazblYTpUbd5NPDl40amudUJiQGmAiA3HLYAEGEW8AFz8CkgR%2FDA26M05gffCVHyAZPFgluf1iq7BQjT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA1OTAwMzU0Njg2NSIMYewYlYGfBkWoWbslKo8FKUhxKJcSxIzt8tElVvCVwQhMrLpK9xajX5j5b695gyyUra1VSvK2928Gqdwce9OF4zCVIDueUbLLB8nAihgQCJhFhVzzf2T4udrjoLjsmgX5vC7f9uu%2BL60b5aQXOwtD0UfHzANwfYbnCHUB1eABNyReHZG93ygm%2BrdsD9CnmvZaZTIP5OE82IQA6TRz6FjHXmbmYZVFFmfo6n%2BDSPc9YNYM4bMDlRpH2AKhZNfWekMtJJWqpieZZagqweLwv1cZTRlS%2FLI56twF3gNFF15GTGk4jPuF0UbB0QnyP5o1U6CLrNSViM7DrZhPnyxITUQC1prK9TQeGCZ5tLTrQkxLLXAy8P7ZiEVajKW4eF%2F%2Ft3vQ4%2Bu1SYkmnh9REs5jUVxvdIE7b18xqVNOfBQF54VzurqOJvAhyDc4zTlivXVdewSW1RTdQbqWDtBeclNaxq92Qj4aFUHTmnrEIEOdlnEzuGYY9JNZ0EbjEFg31NDWC9OGu0AJRnkWXsduE6ZEIqw6sO2ZaG1269rsxGMgPnf%2Fvzj5UB1U4m98jZv5fA44qiXUP4W3HzFybOmzviY917%2FPEVymc9JrW7KKF2cQOC2W37EZ%2BxnHHQ%2FaxHVfeiXh%2FwZjqw2TZRPUG9vz33FvMIZMlWVWxUD6%2FHMu%2BuUoaBoRHDkPo7FzEdtWeoXUaS%2F48%2BHPz7bvLzaQ7XMkkBLZJ%2FShvH1QfdQ4jEqjywjd1E7gXd4skPbLrzDdvM360ojsK%2Fmqz8502WRQGl%2BU1vrGsYkU6XPS7GKyGzIedhpNN1j6x1u22dbID8nIU8Ul%2FO1SQqJcx09uAXUqoz2WECbsc8SNpwL6FOfCQqFMzYowpBRGDaIyHPP3Ur%2FFbUOcRakS%2FjCn0%2FTIBjqyAdnjK4t6fcwGAUgfDKYiEgamN32RSw4l%2FxF4zeCBcgk4jPAwiTGmL%2BTHxv8X2YNjEB2nQ%2FJGFJZO0riF6M9BxX8B7v7utOxDI7GS5TNzSeJor9m7fJsRt1vTZsCUQbJJsNoS%2B55ZLegcEAKkfuV0txIPGS369RQANOmHRlybdPQv7lzd05eTpGCCgtENAxnvRKJ8QUHuURXVQa7LUkeqyLKl%2Blqb7chZmMuhBZEY7PH4Y%2Fo%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20251119T033727Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY4GPRQ45B%2F20251119%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=fce8c8c7703a3891e2d3f6fe969fddb15f622f50d520ecb1e11d345c4315d3f0&hash=5df71da4dda39c884f0a86a9e07b89d412e5de806a0fb2f3dd812a203813d197&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S037877532500240X&tid=spdf-e08bf789-df9c-4a4f-b655-bfe6c15dbc12&sid=e840d82493d9744a9b39ae01350230eeadcdgxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=13025f05520001045053&rr=9a0cab46eded81f5&cc=id" class="stretched-link"></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <i class="bi bi-lightning-charge"></i>
+            <h5>Laser & Optoelektronika</h5>
+            <p>Studi karakteristik laser, interaksi cahaya dengan materi, serta penerapannya pada sistem pengukuran dan komunikasi optik.</p>
+            <a href="https://pdf.sciencedirectassets.com/782700/1-s2.0-S2949736124X00032/1-s2.0-S2949736124000381/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAwaCXVzLWVhc3QtMSJIMEYCIQDCxYBFchPZZfUQIZOaE4t4msOY6HJfU%2FddoYINk3Lo8AIhAONB5iNW2NEnghNtR4eaSVVAVtzxeuOVpu18jijUvfw3KrwFCNT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQBRoMMDU5MDAzNTQ2ODY1IgyXFhzeQIDDEsmhtKEqkAV2X8Pc7n1zKYGiaNEPyeRYYUZCfoCTxDrsv6Mn8Xk7OnQnxnoCj0PYg3FeIKdkP349Yq3nebl%2FNGTPaFoM3ypvOLl6ZBEbGNwdvBNTsWOgeM4i9f%2FZ%2FNTYFNzzvticUgbdr48Z8a1in5KVOyx9LDaDJN9xJOllddaIsSsdgMLJwU5bCIz1oENOsK15czpr0F7JU1dFfgPnayLginQZQd4zDo%2BZ1kMMbSPJSKYK%2FpYinfJNME%2FXadN2SaOxulwJkFYWSO8yMfcn7XcTs187Jf%2BRSbEMrXJLLcmJpDycl4nfYIAtW9sR8d1xWY2dBCzQaxUeVJPl14zL3ga6U4rirTz2KkrDerTimOA4ALcGvlDxS182%2BxDw%2FZRRjFGaUsAtwueHI2%2BhfNVqcbctOGYbAKGASL1B9SpKH4%2FRwRicaVu5POg7jNmak2N1ngjQ5zexqs2v%2BMGNKydKYDiyLm5yhVVDZbLqBExYchrO%2BoKSUb7MJBjlZDm%2B%2FGNjgC8D8ftWxNSYJoFPG%2By42fxXwDcIq7vYPoL8HXxx4rVNS71mKUOvYD1lDQn562gylA7aPw4eCqItmCqDlG4xhVmRSODBl759%2FpoYKBIoAs2f2a9QaPMGD4xn6S0kLICgdWKoRgOvQSzwR9jvUTXbZfg%2F0JHk0xmfyVHGap%2FuBAju7O8NvnOTAO5iI8Xu869w24UD5bSGCLW2TOuAZWadiKCvUmY5xGOnosk5OaY%2Bf45gB1MvMiPn5Pim%2F7i5XJVk9POFja88skqmjM8qY5R2MzexGYAF2q9uO8IC%2BMy%2F5YvN1LBTP6ELMk3XZd2cUeYl%2Fe2%2F7wvBA4cfiEwH0W4PMbRn9RCsGHeXvs5MjQvzcc2eIb7F0uoYrDDX7PTIBjqwAZxri32mg84H1HTZpyLpLAW4rXACfKPfr536zaAmSAaieswhSIFD6%2B9Swb738q1f8iVLzHEFFYk5YqwWDrJgbqtAT6VSCnC%2BJM15FkVz7z0GjBmkKnXtDrqP8aETwWBLzT3dajM9yq%2BVlWiF53frBgB5Z9BOLyCqmzqat4LHg5IashFiw0F4sTA3dFGqu4YxrUXV%2F1BN1c1YvsKPwHwgmqYmZmbYWZnHeI6jZ6DOnywx&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20251119T033811Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYV5YWTMPJ%2F20251119%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=7b5ceb053cb6e0ee9ded510351ac6b69a30c4a6d871d413d58f77aa24868de9c&hash=9c7df03d086e7efb5f134a13de3593867ed479bb2d3104b4361b1ae5ec6b3362&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2949736124000381&tid=spdf-8fddbb0e-3b35-4bcf-a262-3eba32266ed6&sid=e840d82493d9744a9b39ae01350230eeadcdgxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=13025f05520001055106&rr=9a0cac5c0c0d81f5&cc=id" class="stretched-link"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tim Pengajar -->
+  <section class="team-section text-center">
+    <div class="container">
+      <h3 class="fw-bold team-title mb-5">Tim Pengajar & Penanggungjawab Laboratorium</h3>
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-3 col-sm-6">
+          <div class="team-card">
+            <img src="prof arifin.jpg" alt="Kepala Lab">
+            <div class="info">
+              <h6 class="fw-bold">Prof. Dr. Arifin, M.T.</h6>
+              <p>Kepala Laboratorium</p>
+              <a href="https://phys-front.vercel.app/people/9" class="stretched-link"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="team-card">
+            <img src="prof bualkar.jpg" alt="Dosen 1">
+            <div class="info">
+              <h6 class="fw-bold">Prof. Dr. Bualkar Abdullah, M.Eng. Sc.</h6>
+              <p>Dosen Pengajar</p>
+              <a href="https://phys.sci.unhas.ac.id/people/5" class="stretched-link"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="team-card">
+            <img src="prof yaya.jpg" alt="Dosen 2">
+            <div class="info">
+              <h6 class="fw-bold">Prof. Dr. Bidayatul Armynah, M.T.</h6>
+              <p>Dosen Pengajar</p>
+              <a href="https://phys.sci.unhas.ac.id/people/10" class="stretched-link"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="team-card">
+            <img src="ida laila.jpeg" alt="Dosen 3">
+            <div class="info">
+              <h6 class="fw-bold">Ida Laila, S.Si., M.Si.</h6>
+              <p>Dosen Pengajar</p>
+              <a href="https://scholar.google.com/citations?user=10o9KeYAAAAJ&hl=en" class="stretched-link"></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="team-card">
+            <img src="pak syukur.jpg" alt="PLP">
+            <div class="info">
+              <h6 class="fw-bold">Syukur Polanunu, S.T.</h6>
+              <p>PLP / Laboratory Assistant</p>
+              <a href="https://phys.sci.unhas.ac.id/people/17" class="stretched-link"></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="mb-0">&copy; 2025 Laboratorium Fisika Elektronika & Instrumentasi | Universitas Hasanuddin</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

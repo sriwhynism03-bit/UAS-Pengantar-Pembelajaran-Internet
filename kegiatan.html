@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kegiatan & Praktikum | Lab Fisika Elektronika & Instrumentasi</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0f24;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, #0056b3, #00c6ff);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      background-image: url('images/lab-kegiatan-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 40, 0.6);
+    }
+
+    .hero-section .content {
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .hero-section h1 {
+      font-weight: 700;
+    }
+
+    .hero-section p {
+      opacity: 0.9;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Judul Section */
+    .section-title {
+      font-weight: 600;
+      color: #00eaff;
+      border-left: 5px solid #00eaff;
+      padding-left: 12px;
+    }
+
+    /* Card Kegiatan */
+    .info-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(0, 255, 255, 0.3);
+      border-radius: 20px;
+      padding: 20px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.15);
+      height: 100%;
+    }
+
+    .info-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+      background: rgba(0, 255, 255, 0.08);
+    }
+
+    .info-card i {
+      font-size: 2.3rem;
+      color: #00eaff;
+      margin-bottom: 10px;
+    }
+
+    .info-card h5 {
+      font-weight: 600;
+      color: #00eaff;
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      font-size: 0.95rem;
+      color: #d2d7ff;
+      text-align: justify;
+      margin-bottom: 10px;
+    }
+
+    .info-card img {
+      width: 100%;
+      border-radius: 14px;
+      margin-top: 8px;
+      object-fit: cover;
+      max-height: 170px;
+    }
+
+    .text-muted {
+      color: #c3c7ff !important;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #0056b3, #00c6ff);
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-section {
+        height: 40vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Lab Elektronika & Instrumentasi</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="biodata.html">Biodata</a></li>
+          <li class="nav-item"><a class="nav-link active" href="informasi.html">Informasi Lab</a></li>
+          <li class="nav-item"><a class="nav-link" href="matakuliah.html">Mata Kuliah</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kotak Saran</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-section">
+    <div class="content">
+      <h1 class="fw-bold">Kegiatan & Praktikum</h1>
+      <p class="lead">Aktivitas pembelajaran dan riset di Laboratorium Fisika Elektronika & Instrumentasi</p>
+    </div>
+  </header>
+
+  <!-- Deskripsi Singkat -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title mb-4">Gambaran Umum Kegiatan</h2>
+      <p class="text-muted mx-auto" style="max-width: 850px; text-align: justify;">
+        Kegiatan di Laboratorium Fisika Elektronika & Instrumentasi dirancang untuk menggabungkan konsep teori 
+        dengan praktik langsung. Mahasiswa tidak hanya melakukan percobaan dasar, tetapi juga mengerjakan proyek 
+        berbasis riset pada mikrokontroler, mikroprosesor, dan sistem sensor yang relevan dengan kebutuhan industri
+        dan perkembangan teknologi terkini.
+      </p>
+    </div>
+  </section>
+
+  <!-- Kegiatan & Praktikum -->
+  <section class="py-4">
+    <div class="container text-center">
+      <h3 class="section-title mb-4">Jenis Kegiatan & Praktikum</h3>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <i class="bi bi-cpu"></i>
+            <h5>Praktikum Elektronika Dasar</h5>
+            <img src="elfis.jpg" alt="Praktikum Elektronika Dasar">
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <i class="bi bi-broadcast"></i>
+            <h5>Praktikum Sistem Sensor</h5>
+            <img src="sistem sensor.jpg" alt="Praktikum Sistem Sensor">
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <i class="bi bi-sliders"></i>
+            <h5>Diskusi Rutin</h5>
+            <img src="diskusi.jpg" alt="Diskusi Rutin">
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <i class="bi bi-rulers"></i>
+            <h5>Kalibrasi Alat Ukur</h5>
+            <img src="kalibrasi.jpg" alt="Kalibrasi Alat Ukur">
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <i class="bi bi-code-slash"></i>
+            <h5>Proyek Berbasis Mikrokontroler</h5>
+            <img src="mikrokontroler.jpg" alt="Proyek Berbasis Mikrokontroler">
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <i class="bi bi-people"></i>
+            <h5>Pengabdian Masyarakat</h5>
+            <img src="pengabdian.jpg" alt="Pengabdian Masyarakat">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Penutup -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h4 class="section-title mb-3">Peran Kegiatan Praktikum</h4>
+      <p class="text-muted mx-auto" style="max-width: 850px; text-align: justify;">
+        Melalui rangkaian kegiatan praktikum dan proyek di laboratorium, mahasiswa diharapkan memiliki 
+        kemampuan analisis, keterampilan teknis, serta pengalaman langsung dalam merancang, menguji, dan 
+        mengimplementasikan sistem elektronika dan instrumentasi. Pengalaman ini menjadi bekal penting untuk 
+        melanjutkan studi, riset, maupun berkarier di dunia industri berbasis teknologi.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="mb-0">&copy; 2025 Laboratorium Fisika Elektronika & Instrumentasi | Universitas Hasanuddin</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
